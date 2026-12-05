@@ -6,7 +6,7 @@
    ufcstats.com / Greco1899) + ESPN (cartazes, resultados e odds).
    Só vai à internet quando carregas em ↻. Tudo fica no telemóvel («ko_…»).
    ===================================================================== */
-const APP_VER = '1.2.5';
+const APP_VER = '1.2.6';
 
 /* ---------- utilitários ---------- */
 const $ = s => document.querySelector(s);
